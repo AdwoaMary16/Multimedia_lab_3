@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Client-Side Storage</title>
+</head>
+<body>
+
+    <h1>Student Name Storage</h1>
+
+    <label for="studentName">Enter your name:</label>
+    <input type="text" id="studentName">
+
+    <button onclick="saveName()">Save Name</button>
+    <button onclick="showName()">Retrieve Name</button>
+
+    <p id="result"></p>
+
+    <script>
+        function saveName() {
+            const name = document.getElementById("studentName").value;
+            localStorage.setItem("studentName", name);
+            document.getElementById("result").textContent = "Name saved.";
+        }
+
+        function showName() {
+            const name = localStorage.getItem("studentName");
+
+            document.getElementById("result").textContent =
+                name ? "Saved name: " + name : "No name has been saved yet.";
+        }
+    </script>
+
+</body>
+</html>

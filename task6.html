@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 - HTML5 Media Attributes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 25px;
+            line-height: 1.6;
+        }
+
+        h1, h2 {
+            color: darkblue;
+        }
+
+        section {
+            border: 1px solid gray;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        audio {
+            width: 400px;
+        }
+
+        video {
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Task 6: HTML5 Media Attributes Demonstration</h1>
+
+<p>This webpage demonstrates different HTML5 audio and video attributes.</p>
+
+<hr>
+
+<section>
+    <h2>1. Audio Preload - None</h2>
+    <audio controls preload="none">
+        <source src="audio/introduction.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+</section>
+
+<section>
+    <h2>2. Audio Preload - Metadata</h2>
+    <audio controls preload="metadata">
+        <source src="audio/introduction.mp3" type="audio/mpeg">
+    </audio>
+</section>
+
+<section>
+    <h2>3. Audio Preload - Auto</h2>
+    <audio controls preload="auto">
+        <source src="audio/introduction.mp3" type="audio/mpeg">
+    </audio>
+</section>
+
+<section>
+    <h2>4. Audio Loop</h2>
+    <audio controls loop>
+        <source src="audio/introduction.mp3" type="audio/mpeg">
+    </audio>
+</section>
+
+<hr>
+
+<section>
+    <h2>5. Video Preload - Metadata</h2>
+    <video width="600" controls preload="metadata">
+        <source src="videos/campus_tour.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</section>
+
+<section>
+    <h2>6. Video Autoplay Without Muted</h2>
+    <video width="500" controls autoplay>
+        <source src="videos/campus_tour.mp4" type="video/mp4">
+    </video>
+    <p>Some browsers may block autoplay when sound is enabled.</p>
+</section>
+
+<section>
+    <h2>7. Video Autoplay With Muted</h2>
+    <video width="500" controls autoplay muted>
+        <source src="videos/campus_tour.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>8. Video Loop</h2>
+    <video width="500" controls loop>
+        <source src="videos/campus_tour.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>9. Video Dimensions and Poster</h2>
+    <video width="600" height="350" controls poster="images/GCTU.webp">
+        <source src="videos/campus_tour.mp4" type="video/mp4">
+        <p>Your browser cannot play this video.</p>
+        <a href="videos/campus_tour.mp4">Download the video</a>
+    </video>
+</section>
+
+<hr>
+
+<p>
+    <a href="index.html">Return to Homepage</a>
+</p>
+
+</body>
+</html>

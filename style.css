@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: #004080;
+}
+
+header, nav, section, article, aside, footer {
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: darkblue;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+audio {
+    width: 400px;
+    max-width: 100%;
+}
+
+video {
+    max-width: 100%;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
